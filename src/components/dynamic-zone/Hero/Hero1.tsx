@@ -2,7 +2,7 @@ import HeroAnimations from '../../Hero-Animations';
 import { strapiRichTextToText } from '@/src/helpers/common';
 
 const Hero1 = ({data}) => {
-  // console.log(props, 'Asdasdasdasd');
+  console.log(data, 'Asdasdasdasd');
   //relative overflow-hidden bg-paper
   return (
     <section className="relative overflow-hidden bg-paper">
@@ -40,14 +40,14 @@ const Hero1 = ({data}) => {
             {data.heroButtons.map((button, index) => {
               if (index + 1 == data.heroButtons.length) {
                 return (
-                  <a target="_blank" href={button.button.link} key={index} className="inline-flex items-center gap-2 rounded-xl border border-border-strong bg-surface px-6 py-3 text-[15px] font-medium text-ink hover:border-ink active:scale-[0.98] transition-all">
-                    {button.button.text}
+                  <a target="_blank" href={button.button[0].link} key={index} className="inline-flex items-center gap-2 rounded-xl border border-border-strong bg-surface px-6 py-3 text-[15px] font-medium text-ink hover:border-ink active:scale-[0.98] transition-all">
+                    {button.button[0].text}
                   </a>
                 );
               }
               return (
-                <a target="_blank" key={index} href={button.button.link} className="group inline-flex items-center gap-2 rounded-xl bg-accent px-6 py-3 text-[15px] font-medium text-accent-foreground shadow-[0_10px_30px_-12px_hsl(var(--accent)/0.7)] transition-all hover:bg-accent-strong active:scale-[0.98]">
-                  {button.button.text}
+                <a target="_blank" key={index} href={button.button[0].link} className="group inline-flex items-center gap-2 rounded-xl bg-accent px-6 py-3 text-[15px] font-medium text-accent-foreground shadow-[0_10px_30px_-12px_hsl(var(--accent)/0.7)] transition-all hover:bg-accent-strong active:scale-[0.98]">
+                  {button.button[0].text}
                   <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-right h-4 w-4 transition-transform group-hover:translate-x-0.5">
                     <path d="M5 12h14" />
                     <path d="m12 5 7 7-7 7" />

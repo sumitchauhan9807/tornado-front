@@ -34,7 +34,7 @@ const Hero2 = ({ data }) => {
               if (index + 1 == data.heroButtons.length) {
                 return (
                   <a key={index} className="group inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-[14.5px] font-medium text-accent-foreground shadow-[0_8px_24px_-8px_hsl(var(--accent)/0.6)] transition-all hover:bg-accent-strong hover:shadow-[0_12px_32px_-8px_hsl(var(--accent)/0.7)] active:scale-[0.98]" href="/contact?intent=test-route">
-                    {button.button.text}
+                    {button.button[0].text}
                     <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-up-right h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
                       <path d="M7 7h10v10" />
                       <path d="M7 17 17 7" />
@@ -44,7 +44,7 @@ const Hero2 = ({ data }) => {
               }
               return (
                 <a key={index} className="inline-flex items-center gap-2 rounded-full border border-border bg-transparent px-6 py-3 text-[14.5px] font-medium text-ink transition-all hover:bg-surface-muted active:scale-[0.98]" href="/pricing">
-                  {button.button.text}
+                  {button.button[0].text}
                 </a>
               );
             })}
