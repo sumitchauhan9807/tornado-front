@@ -67,6 +67,29 @@ export const COMPANY_QUERY = gql`
           }
         }
 
+        ... on ComponentCommonTeam {
+          blockHeading {
+            heading
+            SubHeading
+            description
+          }
+          teamMembers {
+            description
+            name
+            designation
+            image {
+              url
+            }
+          }
+        }
+        ... on ComponentCommonDetailsCard {
+          heading
+          cardInfo {
+            title
+            info
+          }
+        }
+
         ... on ComponentCommonFaq {
           blockHeading {
             SubHeading
@@ -77,8 +100,9 @@ export const COMPANY_QUERY = gql`
             answer
             question
           }
+          is_open
         }
-        
+
         ... on ComponentCommonContactForm {
           action
           heading

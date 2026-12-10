@@ -7,7 +7,7 @@ const FAQ = lazy(() => import('./FAQ'));
 const CounterUp = lazy(() => import('./CountUp'));
 const CountriesSection = lazy(() => import('./CountriesSection'));
 const ContactForm = lazy(() => import('./ContactForm'));
-const PricingGrid = lazy(() => import('./PricingGrid'));
+const DetailsCard = lazy(() => import('./DetailsCard'));
 
 //ComponentCommonContactForm
 
@@ -19,6 +19,7 @@ const componentMap = {
   // ComponentCommonCounterUp: CounterUp,
   ComponentCommonCountriesSection: CountriesSection,
   ComponentCommonContactForm: ContactForm,
+  ComponentCommonDetailsCard:DetailsCard
   // ComponentPricingPricingGrid: PricingGrid,
   // add others here
 };
