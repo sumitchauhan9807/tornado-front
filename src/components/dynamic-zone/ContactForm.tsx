@@ -6,7 +6,7 @@ const ContactForm = (props) => {
           <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,hsl(0_0%_100%/0.18),transparent_60%)]" />
           <div className="relative grid gap-10 lg:grid-cols-12 lg:items-end">
             <div style={{marginBottom:"16%"}} className="lg:col-span-7">
-              <h2 className="mt-4 font-display text-[clamp(1.75rem,3.4vw,3rem)] font-medium leading-[1.05] tracking-[-0.02em] text-white text-balance">{props.heading}</h2>
+              <h2 className="mt-4 font-display text-[clamp(1.75rem,3.4vw,3rem)] font-medium leading-[1.05] tracking-[-0.02em] text-white text-balance">{props.heading ? props.heading : "Get a quote"}</h2>
               <p className="mt-4 max-w-xl text-[15px] leading-[1.65] text-white/85">{props.subText}</p>
             </div>
             <div className="lg:col-span-5">

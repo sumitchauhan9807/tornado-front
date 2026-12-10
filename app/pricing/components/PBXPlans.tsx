@@ -60,11 +60,11 @@ const PBXPlans = ({ data }) => {
   }, []);
   const [selected, setSelected] = useState(countries[0]);
   const selectedPlan = plans.find((p) => p.country == selected.name);
-  console.log(selectedPlan, 'selectedPlan');
+  // console.log(selectedPlan, 'selectedPlan');
 
   const planTypes = selectedPlan?.plan;
   const activePlanType = planTypes?.filter((p) => p.plan_type == planType);
-  console.log(landlineOnly);
+  // console.log(landlineOnly);
   return (
     <section className="container pb-16 md:pb-20">
       <div id="plans" className="max-w-2xl scroll-mt-28">

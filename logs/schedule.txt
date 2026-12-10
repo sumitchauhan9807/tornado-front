@@ -1,31 +1,31 @@
-========== Scheduler Started: Wednesday, 09/12/2026, 12:16:55 ==========
-[Wednesday, 09/12/2026, 12:16:55] [Scheduler] Setting up jobs at Wednesday, 09/12/2026, 12:16:55
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Clients converted into 10 jobs.
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Found 10 jobs for today.
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 27:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 27:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 26:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 26:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 10:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 10:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 11:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 11:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 9:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 9:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 6:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 6:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 8:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 8:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 12:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 12:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 13:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 13:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Skipping 14:open - 08:00 Berlin time has already passed
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Scheduled 14:close at (20:30 Berlin time)
-[Wednesday, 09/12/2026, 12:16:56] [Scheduler] Setup complete. Active schedules: 10
-[Wednesday, 09/12/2026, 12:16:56] [Sippy] Execution dates: ["2026-12-09T19:30:00.000Z"]
-[Wednesday, 09/12/2026, 12:16:56] [Sippy] Scheduled login at  (20:27 Berlin Time)
-[Wednesday, 09/12/2026, 12:16:56] [Sippy] Active Sippy Login schedules: 1
-[Sippy Login] Wednesday, 09/12/2026, 12:16:56 - Login attempt started
-[Sippy Login] Wednesday, 09/12/2026, 12:16:56 - Login completed - HTTP 302 - Set-Cookie received
-[Wednesday, 09/12/2026, 12:16:57] [Scheduler] Scheduler started successfully
+========== Scheduler Started: Thursday, 10/12/2026, 09:53:58 ==========
+[Thursday, 10/12/2026, 09:53:58] [Scheduler] Setting up jobs at Thursday, 10/12/2026, 09:53:58
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Clients converted into 10 jobs.
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Found 10 jobs for today.
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 27:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 27:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 26:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 26:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 10:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 10:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 11:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 11:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 9:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 9:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 6:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 6:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 8:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 8:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 12:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 12:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 13:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 13:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Skipping 14:open - 08:00 Berlin time has already passed
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Scheduled 14:close at (20:30 Berlin time)
+[Thursday, 10/12/2026, 09:53:59] [Scheduler] Setup complete. Active schedules: 10
+[Thursday, 10/12/2026, 09:53:59] [Sippy] Execution dates: ["2026-12-10T19:30:00.000Z"]
+[Thursday, 10/12/2026, 09:53:59] [Sippy] Scheduled login at  (20:27 Berlin Time)
+[Thursday, 10/12/2026, 09:53:59] [Sippy] Active Sippy Login schedules: 1
+[Sippy Login] Thursday, 10/12/2026, 09:53:59 - Login attempt started
+[Sippy Login] Thursday, 10/12/2026, 09:53:59 - Login completed - HTTP 302 - Set-Cookie received
+[Thursday, 10/12/2026, 09:54:00] [Scheduler] Scheduler started successfully

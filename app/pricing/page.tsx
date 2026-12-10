@@ -10,6 +10,15 @@ import DynamicZone from '@/src/components/dynamic-zone/product';
 import { useMemo, useState } from 'react';
 import { Search, X } from 'lucide-react';
 import PBXPlans from './components/PBXPlans';
+import Hero from './components/Hero';
+import CTA1 from './components/CTA1';
+import CTA2 from './components/CTA2';
+import FeatureComparison from './components/FeatureComparison';
+import CLIRoutes from './components/CLIRoutes';
+
+
+
+
 
 export default function Pricing() {
   //  const params = useParams();
@@ -20,7 +29,7 @@ export default function Pricing() {
   if (loading) return <PageSkeleton />;
   if (error) return <p>Error</p>;
   // console.log(data?.home.content[0].)
-  // console.log(data.test, 'pricing page data');
+  console.log(data.test, 'pricing page data');
   // console.log(data?.products[0],"data?.products[0]")
   // // return null
   if (!data?.test) return <h1>error</h1>;
@@ -28,6 +37,17 @@ export default function Pricing() {
   if (!data?.test) return <PageSkeleton />;
 
   const pbxPlans = data?.test.pbxPlans;
+  const hero = data?.test.hero;
+  const cta = data?.test.cta;
+  const cta2 = data?.test.cta1;
+  const cta3 = data?.test.cta2;
+  const featureComparison = data?.test.featureComparison;
+  const cliRoutes = data?.test.cliRoutes;
+  const content = data?.test.content;
+
+
+
+
 
   return (
     <>
@@ -35,7 +55,15 @@ export default function Pricing() {
         <div className="min-h-screen bg-background text-ink reveal-ready">
           <Header />
           <main>
+            <Hero data={hero}/>
+            <CTA1 data={cta}/>
+
             <PBXPlans data={pbxPlans} />
+            <CTA2 data={cta2}/>
+            <FeatureComparison data={featureComparison}/>
+            <CLIRoutes data={cliRoutes}/>
+            <CTA2 data={cta3}/>
+            <DynamicZone data={content}/>
           </main>
           {/* <DestinationTable />
           <PricingCards /> */}
