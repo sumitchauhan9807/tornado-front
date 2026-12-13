@@ -20,7 +20,7 @@ export default function Features() {
   if (loading) return <PageSkeleton/>;
   if (error) return <p>Error</p>;
   // console.log(data?.home.content[0].)
-  // console.log(data)
+  // console.log(data,"teammm")
   // console.log(data?.industries[0],"data?.features[0]")
   // return null
   if(data?.companies.length == 0) return <h1>{id} companies not found</h1>

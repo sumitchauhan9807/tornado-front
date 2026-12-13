@@ -21,10 +21,17 @@ function Footer() {
       <div className="container-wide py-12 md:py-16">
         <div className="flex flex-col gap-6 border-b border-border pb-10 sm:flex-row sm:items-center sm:justify-between">
           <a className="inline-flex items-center " aria-label="The Telephony Co — Every call matters" href="/">
-            <img  style={{
-                  width: `${logo.width}px`,
-                  height: `${logo.height}px`,
-                }} src={appendBaseUrl(logo.logo.url)} alt="The Telephony Co" className="h-10 w-auto md:h-11 " loading="eager" decoding="async" />
+            <img
+              style={{
+                width: `${logo.width}px`,
+                height: `${logo.height}px`,
+              }}
+              src={appendBaseUrl(logo.logo.url)}
+              alt="The Telephony Co"
+              className="h-10 w-auto md:h-11 "
+              loading="eager"
+              decoding="async"
+            />
           </a>
           <div className="flex items-center gap-2 text-sm">
             <span className="eyebrow mr-1">Region</span>
@@ -69,7 +76,19 @@ function Footer() {
                   <circle cx={12} cy={10} r="2.5" />
                 </svg>
               </span>
-              <p style={{ whiteSpace: "pre-line" }} className="leading-relaxed ">{strapiRichTextToText(companyInfo.main.address)}</p>
+              {/* <p style={{ whiteSpace: "pre-line" }} className="leading-relaxed ">{strapiRichTextToText(companyInfo.main.address)}</p> */}
+              <p style={{ whiteSpace: 'pre-line' }} className="leading-relaxed ">
+                {companyInfo.main.companyAddresses.map((address, index) => {
+                  return (
+                    <>
+                      <p key={index} style={{ whiteSpace: 'pre-line' }} className="leading-relaxed ">
+                        {strapiRichTextToText(address.address)}
+                      </p>
+                      <br />
+                    </>
+                  );
+                })}
+              </p>
             </div>
           </div>
           <div className="md:col-span-2 lg:col-span-3">
@@ -79,12 +98,7 @@ function Footer() {
                 return (
                   <li key={index} className="relative flex items-start">
                     {/* <img src={appendBaseUrl(country.flag.url)} alt={`${country.name} flag`} className="absolute  flex-none rounded-[3px] object-cover" style={{ left: '-40px', top: '5px', height: '20px', width: '32px' }} /> */}
-                    <img
-                      src={appendBaseUrl(country.flag.url)}
-                      alt={`${country.name} flag`}
-                      className="absolute flex-none rounded-[3px] object-cover lg:left-[-40px]"
-                      style={{ top: '5px', height: '20px', width: '32px' }}
-                    />
+                    <img src={appendBaseUrl(country.flag.url)} alt={`${country.name} flag`} className="absolute flex-none rounded-[3px] object-cover lg:left-[-40px]" style={{ top: '5px', height: '20px', width: '32px' }} />
 
                     <span className="text-sm">
                       <a href={`tel:${country.number}`} className="font-medium text-ink-strong transition-colors hover:text-ink">

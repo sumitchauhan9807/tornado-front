@@ -7,6 +7,9 @@ export const FOOTER_QUERY = gql`
         main {
           heading
           address
+          companyAddresses {
+            address
+          }
         }
         countriesSection {
           heading

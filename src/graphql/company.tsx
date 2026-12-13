@@ -67,6 +67,37 @@ export const COMPANY_QUERY = gql`
           }
         }
 
+        ... on ComponentCommonContact {
+          blockHeading {
+            heading
+            description
+            SubHeading
+          }
+          contactCards {
+            text
+            svg
+            number
+            heading
+          }
+        }
+        ... on ComponentTestimonialsTestimonials {
+          blockHeading {
+            heading
+            description
+            SubHeading
+          }
+          testimonialData {
+            description
+            heading
+            preHeading
+            user
+            testimonialStats {
+              value
+              text
+            }
+          }
+        }
+
         ... on ComponentCommonTeam {
           blockHeading {
             heading
