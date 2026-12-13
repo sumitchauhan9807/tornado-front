@@ -11,7 +11,7 @@ function DropDownSimple({ data }) {
         <div className="w-60 rounded-2xl border border-border bg-paper p-2 shadow-[0_24px_60px_-24px_hsl(var(--ink)/0.35)]">
           {data.dropdowns.map((item, index) => {
             return (
-              <a key={index} className="flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-[13.5px] text-ink hover:bg-surface-muted" href="/pricing#plans">
+              <a key={index} className="flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-[13.5px] text-ink hover:bg-surface-muted" href={`/pricing#${item.link}`}>
                 <span dangerouslySetInnerHTML={{__html: item.svg}}></span>
                 {item.name}
               </a>

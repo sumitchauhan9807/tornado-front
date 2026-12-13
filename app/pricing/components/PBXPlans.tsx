@@ -4,7 +4,7 @@ function MarketDropdown({ countries, selected, setSelected }) {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="relative md:w-[15rem]">
+    <div id="pbxplans" className="relative md:w-[15rem]">
       <button type="button" aria-haspopup="listbox" aria-expanded={open} aria-label="Market" onClick={() => setOpen(!open)} className="inline-flex w-full items-center justify-between gap-2 rounded-full border border-border bg-surface px-3.5 py-2 text-[13.5px] font-medium text-ink-strong shadow-sm transition-colors hover:border-ink-subtle focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40 sm:w-auto">
         <span className="inline-flex items-center gap-2">
           <span className="text-lg leading-none">{selected.flag}</span>

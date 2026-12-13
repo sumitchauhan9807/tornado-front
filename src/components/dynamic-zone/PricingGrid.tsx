@@ -1,6 +1,10 @@
 const PricingGrid = (props) => {
   const blockHeading = props?.blockHeading || {};
   const pricingItems = props?.tableGrid || [];
+  const href = [
+    'didpricing',
+    'tollfreepricing'
+  ]
 
   return (
     <section className="container pb-16 md:pb-20">
@@ -16,7 +20,7 @@ const PricingGrid = (props) => {
         <div>
           <div className="grid gap-5 md:grid-cols-3">
             {pricingItems.map((item, index) => (
-              <div key={item.name || index} className="rounded-2xl border border-border bg-surface p-6">
+              <div id={`${href[index]}`} key={item.name || index} className="rounded-2xl border border-border bg-surface p-6">
                 <h3 className="font-display text-lg font-medium text-ink-strong">{item.name}</h3>
 
                 <dl className="mt-4 divide-y divide-border text-[13.5px]">
