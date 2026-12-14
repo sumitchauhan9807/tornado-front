@@ -29,6 +29,10 @@ export const NAVIGATION_QUERY = gql`
         }
       }
       preHeader {
+        countrySwitch {
+          name
+          flag
+        }
         Phonenumber
         leftText1
         leftText2

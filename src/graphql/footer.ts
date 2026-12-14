@@ -6,9 +6,15 @@ export const FOOTER_QUERY = gql`
       companyInfo {
         main {
           heading
-          
+
           companyAddresses {
             address
+            contactNumbers {
+              number
+              flag {
+                url
+              }
+            }
           }
         }
         countriesSection {

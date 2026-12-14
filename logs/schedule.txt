@@ -1,30 +1,31 @@
-========== Scheduler Started: Sunday, 13/12/2026, 13:53:21 ==========
-[Sunday, 13/12/2026, 13:53:21] [Scheduler] Setting up jobs at Sunday, 13/12/2026, 13:53:21
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] Clients converted into 10 jobs.
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] Found 10 jobs for today.
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 27
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 27
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 26
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 26
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 10
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 10
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 11
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 11
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 6
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 6
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 8
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 8
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 12
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 12
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 13
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 13
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 14
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 14
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No openTime for 9
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] No closeTime for 9
-[Sunday, 13/12/2026, 13:53:22] [Scheduler] Setup complete. Active schedules: 0
-[Sunday, 13/12/2026, 13:53:22] [Sippy] Execution dates: []
-[Sunday, 13/12/2026, 13:53:22] [Sippy] Active Sippy Login schedules: 0
-[Sippy Login] Sunday, 13/12/2026, 13:53:22 - Login attempt started
-[Sippy Login] Sunday, 13/12/2026, 13:53:22 - Login completed - HTTP 302 - Set-Cookie received
-[Sunday, 13/12/2026, 13:53:23] [Scheduler] Scheduler started successfully
+========== Scheduler Started: Monday, 14/12/2026, 11:30:26 ==========
+[Monday, 14/12/2026, 11:30:26] [Scheduler] Setting up jobs at Monday, 14/12/2026, 11:30:26
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Clients converted into 10 jobs.
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Found 10 jobs for today.
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 27:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 27:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 26:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 26:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 10:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 10:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 11:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 11:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 6:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 6:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 8:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 8:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 12:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 12:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 13:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 13:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 14:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 14:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Skipping 9:open - 08:00 Berlin time has already passed
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Scheduled 9:close at (20:30 Berlin time)
+[Monday, 14/12/2026, 11:30:27] [Scheduler] Setup complete. Active schedules: 10
+[Monday, 14/12/2026, 11:30:27] [Sippy] Execution dates: ["2026-12-14T19:30:00.000Z"]
+[Monday, 14/12/2026, 11:30:27] [Sippy] Scheduled login at  (20:27 Berlin Time)
+[Monday, 14/12/2026, 11:30:27] [Sippy] Active Sippy Login schedules: 1
+[Sippy Login] Monday, 14/12/2026, 11:30:27 - Login attempt started
+[Sippy Login] Monday, 14/12/2026, 11:30:27 - Login completed - HTTP 302 - Set-Cookie received
+[Monday, 14/12/2026, 11:30:29] [Scheduler] Scheduler started successfully
